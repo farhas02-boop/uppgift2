@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Assignment 2 farida</h2>
+
+<!-- ===== 2a ===== -->
+<p><b>2a resultat:</b></p>
+
+<script>
+    // 2a
+    for (let i = 1; i <= 10; i++) {
+
+        if (i === 5) {
+            document.write("Q ");
+        }
+        else if (i % 2 === 1) {
+            document.write("O ");
+        }
+        else {
+            document.write("X ");
+        }
+    }
+</script>
+
+
+<!-- ===== 2b ===== -->
+<p><br><b>2b resultat:</b></p>
+
+<script>
+    // 2b
+    for (let i = 1; i <= 20; i++) {
+
+        let spaces = Math.floor(Math.random() * 5) + 1;
+        let gap = " ".repeat(spaces);
+
+        document.write("O" + gap);
+    }
+</script>
+
+
+<!-- ===== 2c ===== -->
+<p><br><b>2c resultat (kolla konsolen):</b></p>
+
+<script>
+    // 2c
+    let names = ["farida", "adam", "love", "maria", "sara"];
+
+    for (let i = 0; i < names.length; i++) {
+        let word = names[i];
+
+        for (let j = 0; j < word.length; j++) {
+            console.log(word[j]);
+        }
+    }
+
+    // Extra: första bokstaven stor
+    for (let i = 0; i < names.length; i++) {
+        let big = names[i][0].toUpperCase() + names[i].slice(1);
+        console.log(big);
+    }
+</script>
+
+</body>
+</html>
+
